@@ -41,7 +41,7 @@
     <circle cx="481" cy="35" r="3" fill="#FBBF24">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="519" y="39" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FBBF24">★ 65</text>
+    <text x="519" y="39" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FBBF24">★ 68</text>
 
     <!-- Description -->
     <text x="24" y="94" class="sans" font-size="13" fill="#CBD5E1">免 Root Android 多屏桌面工作站（LocalDeX / 外接显示器）</text>
