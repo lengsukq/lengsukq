@@ -30,21 +30,21 @@
       <rect x="28" y="62" width="248" height="78" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
       <rect x="28" y="62" width="4" height="78" rx="2" fill="#FBBF24"/>
       <text x="46" y="86" class="mono" font-size="11" font-weight="600" fill="#94A3B8">TOTAL STARS</text>
-      <text x="46" y="116" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">421</text>
+      <text x="46" y="116" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">461</text>
       <text x="260" y="116" text-anchor="end" class="mono" font-size="10.5" fill="#FBBF24">All Public Repos</text>
     </g>
     <g>
       <rect x="294" y="62" width="248" height="78" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
       <rect x="294" y="62" width="4" height="78" rx="2" fill="#38BDF8"/>
       <text x="312" y="86" class="mono" font-size="11" font-weight="600" fill="#94A3B8">ORIGINAL STARS</text>
-      <text x="312" y="116" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">367</text>
+      <text x="312" y="116" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">379</text>
       <text x="526" y="116" text-anchor="end" class="mono" font-size="10.5" fill="#38BDF8">38 Active Projects</text>
     </g>
     <g>
       <rect x="28" y="152" width="248" height="78" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
       <rect x="28" y="152" width="4" height="78" rx="2" fill="#34D399"/>
       <text x="46" y="176" class="mono" font-size="11" font-weight="600" fill="#94A3B8">PUBLIC REPOS</text>
-      <text x="46" y="206" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">73</text>
+      <text x="46" y="206" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">74</text>
       <text x="260" y="206" text-anchor="end" class="mono" font-size="10.5" fill="#34D399">Open Source</text>
     </g>
     <g>
