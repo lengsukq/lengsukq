@@ -1,26 +1,26 @@
 ﻿<div align="center">
-  <img src="./assets/hero.svg" alt="lengsukq Cyber Terminal Hero" width="100%"/>
+  <img src="./assets/hero.svg" alt="lengsukq Aurora Glass Profile" width="100%"/>
 </div>
 
 <br>
 
 <div align="center">
   <a href="https://blog.lengsu.top/">
-    <img src="https://img.shields.io/badge/BLOG-0B1221?style=for-the-badge&logo=astro&logoColor=38BDF8&labelColor=0F172A" alt="Blog">
+    <img src="https://img.shields.io/badge/BLOG-F1F5FB?style=for-the-badge&logo=astro&logoColor=0369A1&labelColor=EDF2F9" alt="Blog">
   </a>
   <a href="https://chat.lengsu.top/">
-    <img src="https://img.shields.io/badge/AI_CHAT-0B1221?style=for-the-badge&logo=openai&logoColor=34D399&labelColor=0F172A" alt="AI Chat">
+    <img src="https://img.shields.io/badge/AI_CHAT-F1F5FB?style=for-the-badge&logo=openai&logoColor=047857&labelColor=EDF2F9" alt="AI Chat">
   </a>
   <a href="https://tools.lengsu.top/">
-    <img src="https://img.shields.io/badge/TOOLS-0B1221?style=for-the-badge&logo=vercel&logoColor=A78BFA&labelColor=0F172A" alt="Tools">
+    <img src="https://img.shields.io/badge/TOOLS-F1F5FB?style=for-the-badge&logo=vercel&logoColor=6D28D9&labelColor=EDF2F9" alt="Tools">
   </a>
   <a href="https://github.com/lengsukq?tab=followers">
-    <img src="https://img.shields.io/github/followers/lengsukq?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=0F172A&logo=github" alt="Followers">
+    <img src="https://img.shields.io/github/followers/lengsukq?label=FOLLOWERS&style=for-the-badge&color=38BDF8&labelColor=EDF2F9&logo=github" alt="Followers">
   </a>
   <a href="https://github.com/lengsukq?tab=repositories">
-    <img src="https://img.shields.io/github/stars/lengsukq?label=STARS&style=for-the-badge&color=FBBF24&labelColor=0F172A&logo=github" alt="Stars">
+    <img src="https://img.shields.io/github/stars/lengsukq?label=STARS&style=for-the-badge&color=FBBF24&labelColor=EDF2F9&logo=github" alt="Stars">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=lengsukq&color=818CF8&labelColor=0F172A&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=lengsukq&color=818CF8&labelColor=EDF2F9&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
 </div>
 
 <br>
@@ -29,25 +29,41 @@
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </div>
 
-## 💎 Flagship & Actively Maintained Projects
+## ⭐ Most Starred Projects
 
-> 聚焦 **Apple Silicon 原生生态**、**Android 跨端互联**、**AI Agents 工作流** 与 **全栈自托管基础设施**（卡片数据由 GitHub Actions 自动同步）。
+> 社区认可度最高的代表性作品 · 按本次更新时的 Star 数排序，卡片数据由 GitHub Actions 每日同步。
+
+<p align="center">
+  <a href="https://github.com/lengsukq/OpalDesk"><img src="./assets/card-opaldesk.svg" width="49%" alt="OpalDesk"/></a>
+  <a href="https://github.com/lengsukq/ParaphrasingToolClient"><img src="./assets/card-paraphrasing.svg" width="49%" alt="ParaphrasingToolClient"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/lengsukq/coding-tools-mcp"><img src="./assets/card-coding-tools-mcp.svg" width="49%" alt="coding-tools-mcp"/></a>
+  <a href="https://github.com/lengsukq/romance-hub"><img src="./assets/card-romance-hub.svg" width="49%" alt="romance-hub"/></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/lengsukq/daily_push"><img src="https://img.shields.io/github/stars/lengsukq/daily_push?style=flat-square&label=daily_push&color=D97706&labelColor=EDF2F9" alt="daily_push Stars"/></a>
+<a href="https://github.com/lengsukq/wechat-bot"><img src="https://img.shields.io/github/stars/lengsukq/wechat-bot?style=flat-square&label=wechat-bot&color=D97706&labelColor=EDF2F9" alt="wechat-bot Stars"/></a>
+<a href="https://github.com/lengsukq/SmartBookkeeper"><img src="https://img.shields.io/github/stars/lengsukq/SmartBookkeeper?style=flat-square&label=SmartBookkeeper&color=D97706&labelColor=EDF2F9" alt="SmartBookkeeper Stars"/></a>
+<a href="https://github.com/lengsukq/cloudflare-workers"><img src="https://img.shields.io/github/stars/lengsukq/cloudflare-workers?style=flat-square&label=cloudflare-workers&color=D97706&labelColor=EDF2F9" alt="cloudflare-workers Stars"/></a>
+</p>
+
+## 💎 More Actively Maintained Projects
+
+> Apple Silicon 原生生态、跨端互联、AI Agents 与自托管基础设施。
 
 <p align="center">
   <a href="https://github.com/lengsukq/Lucent"><img src="./assets/card-lucent.svg" width="49%" alt="Lucent"/></a>
-  <a href="https://github.com/lengsukq/OpalDesk"><img src="./assets/card-opaldesk.svg" width="49%" alt="OpalDesk"/></a>
-</p>
-<p align="center">
   <a href="https://github.com/lengsukq/LightIsle"><img src="./assets/card-lightisle.svg" width="49%" alt="LightIsle"/></a>
+</p>
+<p align="center">
   <a href="https://github.com/lengsukq/sts2-macos-launcher"><img src="./assets/card-sts2.svg" width="49%" alt="sts2-macos-launcher"/></a>
-</p>
-<p align="center">
   <a href="https://github.com/lengsukq/LexiLoop"><img src="./assets/card-lexiloop.svg" width="49%" alt="LexiLoop"/></a>
-  <a href="https://github.com/lengsukq/MoteFlow"><img src="./assets/card-moteflow.svg" width="49%" alt="MoteFlow"/></a>
 </p>
 <p align="center">
+  <a href="https://github.com/lengsukq/MoteFlow"><img src="./assets/card-moteflow.svg" width="49%" alt="MoteFlow"/></a>
   <a href="https://github.com/lengsukq/cloudwatch-ai-alert"><img src="./assets/card-cloudwatch.svg" width="49%" alt="cloudwatch-ai-alert"/></a>
-  <a href="https://github.com/lengsukq/ParaphrasingToolClient"><img src="./assets/card-paraphrasing.svg" width="49%" alt="ParaphrasingToolClient"/></a>
 </p>
 
 <br>
@@ -88,22 +104,22 @@
 ### 🤖 AI Agents · MCP · Dev Infrastructure
 - **[LexiLoop 词环](https://github.com/lengsukq/LexiLoop)** `Next.js 16 · PG` — FSRS 间隔重复 + AI 结构化初始化词汇复习应用 ([在线](https://lexi-loop-nu.vercel.app))
 - **[QA-Agent](https://github.com/lengsukq/QA-Agent)** `TypeScript` — 项目级 AI 测试工作流编排运行时，支持跨宿主 Skill 与证据链
-- **[coding-tools-mcp](https://github.com/lengsukq/coding-tools-mcp)** `Rust` ⭐25 — 为 AI Agent 提供完整编码能力的高性能 MCP Server
+- **[coding-tools-mcp](https://github.com/lengsukq/coding-tools-mcp)** `Rust` — 为 AI Agent 提供完整编码能力的高性能 MCP Server
 - **[cloudwatch-ai-alert](https://github.com/lengsukq/cloudwatch-ai-alert)** `FastAPI · React` — AI 驱动的 AWS CloudWatch 告警诊断平台
 - **[dsh-gateway-ctl](https://github.com/lengsukq/dsh-gateway-ctl)** `JavaScript` — DSH 统一安全远程网关插件（设备凭证 + 会话鉴权）
-- **[SmartBookkeeper](https://github.com/lengsukq/SmartBookkeeper)** `FastAPI · AI` ⭐7 — 智能记账机器人后端服务
+- **[SmartBookkeeper](https://github.com/lengsukq/SmartBookkeeper)** `FastAPI · AI` — 智能记账机器人后端服务
 
     </td>
     <td width="50%" valign="top">
 
 ### 🌐 Web Apps · HomeLab · Automation
-- **[romance-hub 锦书](https://github.com/lengsukq/romance-hub)** `Flutter · Next.js` ⭐38 — 古风情侣任务、积分赠礼与心意管理系统 ([在线](https://love-trick.lengsu.top))
-- **[ParaphrasingToolClient](https://github.com/lengsukq/ParaphrasingToolClient)** `Vue 3 · TS` ⭐80 — 论文 AI 降重客户端 ([在线](https://parap.lengsu.top/))
+- **[romance-hub 锦书](https://github.com/lengsukq/romance-hub)** `Flutter · Next.js` — 古风情侣任务、积分赠礼与心意管理系统 ([在线](https://love-trick.lengsu.top))
+- **[ParaphrasingToolClient](https://github.com/lengsukq/ParaphrasingToolClient)** `Vue 3 · TS` — 论文 AI 降重客户端 ([在线](https://parap.lengsu.top/))
 - **[questionhub 题集](https://github.com/lengsukq/questionhub)** `Next.js · PWA` — 离线优先本地刷题与间隔复习应用 ([在线](https://questionhub-two.vercel.app))
 - **[calorie-crew](https://github.com/lengsukq/calorie-crew)** `TypeScript` — 轻量化卡路里追踪应用 ([在线](https://calorie-crew-blue.vercel.app))
 - **[SkyLink](https://github.com/lengsukq/SkyLink)** `Go · Cloudflare` — 单隧道域名分流 + DNS + DDNS + EasyTier Mesh 面板
-- **[cpe-monitor](https://github.com/lengsukq/cpe-monitor)** `TypeScript` ⭐4 — H153 CPE 流量监控、实时告警与每日报告系统
-- **[daily_push](https://github.com/lengsukq/daily_push)** `Python · Actions` ⭐9 — 微信公众号每日自动化消息推送
+- **[cpe-monitor](https://github.com/lengsukq/cpe-monitor)** `TypeScript` — H153 CPE 流量监控、实时告警与每日报告系统
+- **[daily_push](https://github.com/lengsukq/daily_push)** `Python · Actions` — 微信公众号每日自动化消息推送
 
     </td>
   </tr>
@@ -119,8 +135,8 @@
 | [pic-su](https://github.com/lengsukq/pic-su) | Next.js · Tailwind | 图床管理系统（[在线访问](https://pic-su.lengsu.top)） |
 | [bilibili-music](https://github.com/lengsukq/bilibili-music) | TypeScript | Bilibili 单个视频与收藏夹音频解析 |
 | [lengsukq-tampermonkey](https://github.com/lengsukq/lengsukq-tampermonkey) | JavaScript | 自用效率油猴脚本集合 |
-| [TV](https://github.com/lengsukq/TV) | Python ⭐2 | TVBox / IPTV 直播源自动测速过滤与定时更新 |
-| [baitengReptile](https://github.com/lengsukq/baitengReptile) | Python ⭐2 | 爬虫采集与自动化签到工具 |
+| [TV](https://github.com/lengsukq/TV) | Python | TVBox / IPTV 直播源自动测速过滤与定时更新 |
+| [baitengReptile](https://github.com/lengsukq/baitengReptile) | Python | 爬虫采集与自动化签到工具 |
 | [wechat-bot](https://github.com/wangrongding/wechat-bot) | Node.js | 微信机器人（核心开发者） |
 
 </details>
@@ -153,7 +169,7 @@
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/Vue_3-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=0369A1"/>
 <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -199,13 +215,13 @@
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lengsukq&theme=tokyonight&hide_border=true&background=070B14&ring=38BDF8&fire=34D399&currStreakLabel=A78BFA" alt="GitHub Streak" height="175"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lengsukq&theme=default&hide_border=true&background=F7FAFF&ring=0284C7&fire=059669&currStreakLabel=7C3AED" alt="GitHub Streak" height="175"/>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lengsukq&bg_color=070B14&color=38BDF8&line=38BDF8&point=34D399&area_color=1E293B&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lengsukq&bg_color=F7FAFF&color=25354F&line=0284C7&point=059669&area_color=DBEAFE&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
 </div>
 
 <br>
@@ -238,5 +254,5 @@
 <br>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:38BDF8,100:070B14&height=110&section=footer&text=Keep%20Building%20Cool%20Systems&fontSize=22&fontColor=E0F2FE&fontAlignY=68" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0F6FF,50:C4B5FD,100:E0F2FE&height=110&section=footer&text=Keep%20Building%20Cool%20Systems&fontSize=22&fontColor=25354F&fontAlignY=68" width="100%"/>
 </div>
