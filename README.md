@@ -29,6 +29,8 @@
   <img src="./assets/divider.svg" alt="" width="100%"/>
 </div>
 
+> **求职 / Open to work** · 杭州或远程 / Hangzhou or remote · AI 应用、Agent、全栈开发 / AI apps, agents & full-stack · [个人介绍与作品 / About & work](https://blog.lengsu.top/about)
+
 ## ⭐ Most Starred Projects
 
 > 社区认可度最高的代表性作品 · 按本次更新时的 Star 数排序，卡片数据由 GitHub Actions 每日同步。
